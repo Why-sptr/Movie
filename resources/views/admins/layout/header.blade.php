@@ -56,7 +56,7 @@
                             </a>
                         </li>
                         <li>
-                            <a class="dropdown-item" href="index2.html">
+                            <a class="dropdown-item" href="{{ route('admin.dashboard') }}">
                                 <div class="d-flex align-items-center">
                                     <div class=""><i class="bi bi-speedometer"></i></div>
                                     <div class="ms-3"><span>Dashboard</span></div>

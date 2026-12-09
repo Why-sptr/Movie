@@ -12,6 +12,7 @@
   <!--app-->
   <script src="{{ asset('admin-assets/js/app.js') }}"></script>
   <script src="{{ asset('admin-assets/js/index.js') }}"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script>
     new PerfectScrollbar(".best-product")
  </script>
